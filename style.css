@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+body {
+    background-color: #e0e0e0;
+    transition: background-color 0.9s, color 0.9s;
+    font-family: "Roboto";
+    padding-top: 50px;
+    padding-bottom:93px;
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 50%, #a1c4fd 100%);
+}
+
+.bg {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+    transition: background-color 0.9s;
+    background-image: url("https://ik.imagekit.io/hhucrggp0/bg.jpg?updatedAt=1757340032681");
+    background-size: cover;
+    height: 80vh;
+}
+
+.heading-1 {
+    font-family: "Merriweather", serif;
+    font-size: 35px;
+}
+
+#dark-mode-toggle{
+    background-color: #171717;
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+    cursor: pointer;
+    transition: background-color 0.9s, border-color 0.9s;
+}
+.description-1 {
+    font-family: "Roboto";
+    font-size: 20px;
+}
+.note-input {
+    width: 100%;
+    border: 2px solid #333;
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    background-color: #f0f2f5;
+    color: #1c1e21;
+}
+.notes-logo{
+    height: 40px;
+    width:40px;
+    border-radius: 10px;
+    background-color: transparent;
+}
+.add-button{
+    height: 35px;
+    width: 70px;
+    font-family: "Roboto";
+    font-size: 15px;
+   background: #bb86fc;
+    transition: background-color 0.9s, border-color 0.9s;
+    border-radius: 15px;
+    cursor: pointer;
+    color: white;
+    border: none;
+}
+#search-bar{
+    width: 60%;
+    border: 2px solid #333;
+    border-radius: 15px;
+    font-size: 14px;
+    box-sizing: border-box;
+    background-color: #c4f7dd;
+    color: #1c1e21;
+}
+#note-input{
+    width: 80%;
+    border: 2px solid #333;
+    border-radius: 15px;
+    font-size: 13px;
+    box-sizing: border-box;
+    background-color: #c4f7dd;
+    color: #1c1e21;
+}
+.notes-container {
+    font-family: "Roboto";
+}
+.note {
+    background: #fff9c4;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    word-break: break-word;
+    border-left: 5px solid transparent;
+    transition: background-color 0.9s, border-color 0.9s;
+}
+
+.note.pinned {
+    border-left: 5px solid #007bff;
+    background: #fff9c4;
+}
+
+.note-content {
+    flex-grow: 1;
+}
+
+.note-actions button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 8px;
+    color: #1c1e21;
+    transition: background-color 0.9s, border-color 0.9s;
+}
+
+.delete-btn {
+    color: #ff4136;
+    transition: background-color 0.9s, border-color 0.9s;
+}
+
+.edit-btn {
+    color: #007bff;
+    transition: background-color 0.9s, border-color 0.9s;
+}
+
+.pin-btn {
+    color: #ffc107;
+    transition: background-color 0.9s, border-color 0.9s;
+}
+
+body.dark-mode .edit-btn {
+    color: #bb86fc;
+    transition: background-color 0.9s, border-color 0.9s;
+}
+
+body.dark-mode .delete-btn {
+    color: #cf6679;
+    transition: background-color 0.9s, border-color 0.9s;
+}
+body.dark-mode {
+    background: #121212 !important;
+    color:  #e0e0e0 !important;
+    transition: background-color 0.9s, border-color 0.9s;
+}
+
+body.dark-mode .bg {
+    background-image: url("https://ik.imagekit.io/hhucrggp0/bg-dark.jpg?updatedAt=1757340032773");
+    background-color: #1e1e1e;
+}
+
+body.dark-mode .note {
+    background: #424242;
+    color:  #e0e0e0;
+    border-left: 5px solid #444;
+}
+
+body.dark-mode .note.pinned {
+    border-left: 5px solid #bb86fc;
+    background: #424242;
+}
+
+body.dark-mode .note-actions button {
+    color:  #e0e0e0;
+    transition: background-color 0.9s, border-color 0.9s;
+}
+
+body.dark-mode .add-button {
+    
+     background:linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+     transition: background-color 0.9s, border-color 0.9s;
+    color: #fff;
+}
+
+body.dark-mode .add-button:hover {
+    background: #985eff;
+}
+
+body.dark-mode .note-input,
+body.dark-mode #search-bar,
+body.dark-mode #note-input {
+    background-color: #232323;
+    color:  #e0e0e0;
+    border: 2px solid #444;
+}
